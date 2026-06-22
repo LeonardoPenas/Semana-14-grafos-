@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Semana14_Grafos_5173_EstrucDat
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+        }
+    }
+}
